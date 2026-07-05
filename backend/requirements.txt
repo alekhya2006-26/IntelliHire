@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pymongo
+motor
+pydantic
+pydantic-settings
+python-dotenv
+google-generativeai
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+pypdf
+reportlab
+email-validator

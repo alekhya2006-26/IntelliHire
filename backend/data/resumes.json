@@ -1,0 +1,45 @@
+[
+  {
+    "userId": "google-mock-id",
+    "fileName": "SIDHI Resume (1).pdf",
+    "uploadedAt": "2026-07-04T19:13:23.587807",
+    "skills": [
+      "Software Engineering",
+      "Problem Solving",
+      "Web Architecture"
+    ],
+    "experienceLevel": "Senior",
+    "suggestedRoles": [
+      "AI Engineer",
+      "Software Engineer"
+    ],
+    "_id": "4f5d5a69-bffb-4ccf-9e7c-00ed9a648e71",
+    "id": "4f5d5a69-bffb-4ccf-9e7c-00ed9a648e71"
+  },
+  {
+    "userId": "google-mock-id",
+    "fileName": "sidhi_resume.pdf",
+    "uploadedAt": "2026-07-04T19:26:50.674946",
+    "skills": [
+      "Python",
+      "Javascript",
+      "React",
+      "Node",
+      "Fastapi",
+      "SQL",
+      "Docker",
+      "Git",
+      "Java",
+      "Html",
+      "Css"
+    ],
+    "experienceLevel": "Junior",
+    "suggestedRoles": [
+      "AI Engineer",
+      "Frontend Developer",
+      "Software Engineer"
+    ],
+    "_id": "e68e2050-13ca-426d-8d80-842c545f273f",
+    "id": "e68e2050-13ca-426d-8d80-842c545f273f"
+  }
+]

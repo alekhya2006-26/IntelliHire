@@ -1,0 +1,365 @@
+[
+  {
+    "id": "d85ea92c-de19-4d4c-b320-5142b4e9b971",
+    "userId": "google-mock-id",
+    "company": "Meta",
+    "role": "Data Scientist",
+    "difficulty": "Hard",
+    "status": "completed",
+    "createdAt": "2026-07-04T19:14:03.239741",
+    "updatedAt": "2026-07-04T19:19:42.651064",
+    "messages": [
+      {
+        "id": "ai-7c92a6eb",
+        "role": "interviewer",
+        "content": "Tell me about a time when you disagreed with a technical decision made by your lead. How did you handle the discussion and what was the outcome?",
+        "timestamp": "2026-07-04T19:14:03.379310"
+      },
+      {
+        "id": "ai-3c5ef4d2",
+        "role": "interviewer",
+        "content": "How does Garbage Collection work in your primary programming language, and what are the main causes of memory leaks in production?",
+        "timestamp": "2026-07-04T19:14:03.443612"
+      },
+      {
+        "id": "cand-f6beb695",
+        "role": "candidate",
+        "content": "Garbage collection is used to store the extra adresses in the code which are unused",
+        "timestamp": "2026-07-04T19:15:19.657221",
+        "evaluation": {
+          "score": 55,
+          "technicalAccuracy": 59,
+          "communication": 61,
+          "confidence": 60,
+          "problemSolving": 56,
+          "completeness": 49,
+          "grammar": 90,
+          "professionalism": 85,
+          "feedback": "Decent description. The candidate touched on core architectural parameters but could provide more details on implementation details, security, or concrete edge case fallbacks.",
+          "idealAnswer": "An ideal response would lay out the constraints (e.g. latency targets), detail the algorithm selected (like Token Bucket or Leaky Bucket), explain how state is persisted (Redis hashes with TTLs), and trace the pipeline during concurrent bursts.",
+          "improvementTips": [
+            "Structure answers using the STAR method: Situation, Task, Action, and Result.",
+            "Explicitly detail memory and run-time complexity limits (Big O analysis)."
+          ],
+          "learningResources": [
+            {
+              "type": "video",
+              "title": "System Design Primer - Rate Limiting & Scalability",
+              "url": "https://www.youtube.com/results?search_query=system+design+rate+limiter"
+            },
+            {
+              "type": "book",
+              "title": "Designing Data-Intensive Applications by Martin Kleppmann",
+              "url": "https://www.google.com/search?q=Designing+Data-Intensive+Applications"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ai-8d10170d",
+        "role": "interviewer",
+        "content": "Can you explain the difference between a process and a thread, and when you would use one over the other?",
+        "timestamp": "2026-07-04T19:15:19.723484"
+      },
+      {
+        "id": "cand-3e32a68c",
+        "role": "candidate",
+        "content": "process is an independent program in memory",
+        "timestamp": "2026-07-04T19:17:06.699091",
+        "evaluation": {
+          "score": 35,
+          "technicalAccuracy": 36,
+          "communication": 42,
+          "confidence": 40,
+          "problemSolving": 38,
+          "completeness": 28,
+          "grammar": 90,
+          "professionalism": 85,
+          "feedback": "Decent description. The candidate touched on core architectural parameters but could provide more details on implementation details, security, or concrete edge case fallbacks.",
+          "idealAnswer": "An ideal response would lay out the constraints (e.g. latency targets), detail the algorithm selected (like Token Bucket or Leaky Bucket), explain how state is persisted (Redis hashes with TTLs), and trace the pipeline during concurrent bursts.",
+          "improvementTips": [
+            "Structure answers using the STAR method: Situation, Task, Action, and Result.",
+            "Explicitly detail memory and run-time complexity limits (Big O analysis)."
+          ],
+          "learningResources": [
+            {
+              "type": "video",
+              "title": "System Design Primer - Rate Limiting & Scalability",
+              "url": "https://www.youtube.com/results?search_query=system+design+rate+limiter"
+            },
+            {
+              "type": "book",
+              "title": "Designing Data-Intensive Applications by Martin Kleppmann",
+              "url": "https://www.google.com/search?q=Designing+Data-Intensive+Applications"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ai-988d19bf",
+        "role": "interviewer",
+        "content": "Design a globally distributed rate limiter that can handle 100,000 requests per second. Which algorithm would you use and how would you store token counts?",
+        "timestamp": "2026-07-04T19:17:06.745921"
+      },
+      {
+        "id": "cand-496d318e",
+        "role": "candidate",
+        "content": "system design",
+        "timestamp": "2026-07-04T19:17:42.534971",
+        "evaluation": {
+          "score": 38,
+          "technicalAccuracy": 39,
+          "communication": 40,
+          "confidence": 47,
+          "problemSolving": 41,
+          "completeness": 41,
+          "grammar": 90,
+          "professionalism": 85,
+          "feedback": "Decent description. The candidate touched on core architectural parameters but could provide more details on implementation details, security, or concrete edge case fallbacks.",
+          "idealAnswer": "An ideal response would lay out the constraints (e.g. latency targets), detail the algorithm selected (like Token Bucket or Leaky Bucket), explain how state is persisted (Redis hashes with TTLs), and trace the pipeline during concurrent bursts.",
+          "improvementTips": [
+            "Structure answers using the STAR method: Situation, Task, Action, and Result.",
+            "Explicitly detail memory and run-time complexity limits (Big O analysis)."
+          ],
+          "learningResources": [
+            {
+              "type": "video",
+              "title": "System Design Primer - Rate Limiting & Scalability",
+              "url": "https://www.youtube.com/results?search_query=system+design+rate+limiter"
+            },
+            {
+              "type": "book",
+              "title": "Designing Data-Intensive Applications by Martin Kleppmann",
+              "url": "https://www.google.com/search?q=Designing+Data-Intensive+Applications"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ai-e9671d2d",
+        "role": "interviewer",
+        "content": "Design a resilient message consumption pipeline that processes jobs from Kafka and updates a SQL database, guaranteeing exactly-once semantics.",
+        "timestamp": "2026-07-04T19:17:42.588462"
+      },
+      {
+        "id": "cand-b6d77627",
+        "role": "candidate",
+        "content": "Actually , i am not sure about that i will let you know ",
+        "timestamp": "2026-07-04T19:18:39.618987",
+        "evaluation": {
+          "score": 35,
+          "technicalAccuracy": 32,
+          "communication": 40,
+          "confidence": 40,
+          "problemSolving": 34,
+          "completeness": 28,
+          "grammar": 90,
+          "professionalism": 85,
+          "feedback": "Decent description. The candidate touched on core architectural parameters but could provide more details on implementation details, security, or concrete edge case fallbacks.",
+          "idealAnswer": "An ideal response would lay out the constraints (e.g. latency targets), detail the algorithm selected (like Token Bucket or Leaky Bucket), explain how state is persisted (Redis hashes with TTLs), and trace the pipeline during concurrent bursts.",
+          "improvementTips": [
+            "Structure answers using the STAR method: Situation, Task, Action, and Result.",
+            "Explicitly detail memory and run-time complexity limits (Big O analysis)."
+          ],
+          "learningResources": [
+            {
+              "type": "video",
+              "title": "System Design Primer - Rate Limiting & Scalability",
+              "url": "https://www.youtube.com/results?search_query=system+design+rate+limiter"
+            },
+            {
+              "type": "book",
+              "title": "Designing Data-Intensive Applications by Martin Kleppmann",
+              "url": "https://www.google.com/search?q=Designing+Data-Intensive+Applications"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ai-6e05fa4a",
+        "role": "interviewer",
+        "content": "Design a resilient message consumption pipeline that processes jobs from Kafka and updates a SQL database, guaranteeing exactly-once semantics.",
+        "timestamp": "2026-07-04T19:18:39.670838"
+      },
+      {
+        "id": "cand-af8170b7",
+        "role": "candidate",
+        "content": "i don't know the answer currently ",
+        "timestamp": "2026-07-04T19:19:42.646492",
+        "evaluation": {
+          "score": 35,
+          "technicalAccuracy": 37,
+          "communication": 42,
+          "confidence": 43,
+          "problemSolving": 30,
+          "completeness": 27,
+          "grammar": 90,
+          "professionalism": 85,
+          "feedback": "Decent description. The candidate touched on core architectural parameters but could provide more details on implementation details, security, or concrete edge case fallbacks.",
+          "idealAnswer": "An ideal response would lay out the constraints (e.g. latency targets), detail the algorithm selected (like Token Bucket or Leaky Bucket), explain how state is persisted (Redis hashes with TTLs), and trace the pipeline during concurrent bursts.",
+          "improvementTips": [
+            "Structure answers using the STAR method: Situation, Task, Action, and Result.",
+            "Explicitly detail memory and run-time complexity limits (Big O analysis)."
+          ],
+          "learningResources": [
+            {
+              "type": "video",
+              "title": "System Design Primer - Rate Limiting & Scalability",
+              "url": "https://www.youtube.com/results?search_query=system+design+rate+limiter"
+            },
+            {
+              "type": "book",
+              "title": "Designing Data-Intensive Applications by Martin Kleppmann",
+              "url": "https://www.google.com/search?q=Designing+Data-Intensive+Applications"
+            }
+          ]
+        }
+      }
+    ],
+    "currentQuestionIndex": 5,
+    "totalQuestions": 5,
+    "activeQuestions": [
+      {
+        "id": "894c640a-7265-48a0-a364-4ced47c2f2db",
+        "text": "Tell me about a time when you disagreed with a technical decision made by your lead. How did you handle the discussion and what was the outcome?",
+        "category": "Behavioral",
+        "difficulty": "Medium",
+        "suggestedPoints": [
+          "STAR format",
+          "Disagreement resolution",
+          "Data-driven negotiation"
+        ]
+      },
+      {
+        "id": "4d541f66-9db7-42ab-9c20-5167b29552cd",
+        "text": "How does Garbage Collection work in your primary programming language, and what are the main causes of memory leaks in production?",
+        "category": "Technical",
+        "difficulty": "Medium",
+        "suggestedPoints": [
+          "Reference counting",
+          "Mark-and-sweep",
+          "Unclosed resources",
+          "Static references"
+        ]
+      },
+      {
+        "id": "45b77537-23c7-417a-a5ef-581a72227a0b",
+        "text": "Can you explain the difference between a process and a thread, and when you would use one over the other?",
+        "category": "Technical",
+        "difficulty": "Easy",
+        "suggestedPoints": [
+          "Memory sharing",
+          "Context switching overhead",
+          "Concurrency vs Parallelism"
+        ]
+      },
+      {
+        "id": "afa31361-5ea1-4572-8001-2394dccd9c8d",
+        "text": "Design a globally distributed rate limiter that can handle 100,000 requests per second. Which algorithm would you use and how would you store token counts?",
+        "category": "Technical",
+        "difficulty": "Hard",
+        "suggestedPoints": [
+          "Token Bucket",
+          "Sliding Window Log",
+          "Redis cluster caching",
+          "Clock synchronization"
+        ]
+      },
+      {
+        "id": "52af3908-7756-4b97-b70d-6a2582f9bf66",
+        "text": "Design a resilient message consumption pipeline that processes jobs from Kafka and updates a SQL database, guaranteeing exactly-once semantics.",
+        "category": "Technical",
+        "difficulty": "Hard",
+        "suggestedPoints": [
+          "Idempotent operations",
+          "Kafka offsets commits",
+          "Distributed locks"
+        ]
+      },
+      {
+        "id": "13b99e63-5c01-4a26-b86b-46930ebd91b8",
+        "text": "Design a resilient message consumption pipeline that processes jobs from Kafka and updates a SQL database, guaranteeing exactly-once semantics.",
+        "category": "Technical",
+        "difficulty": "Hard",
+        "suggestedPoints": [
+          "Idempotent operations",
+          "Kafka offsets commits",
+          "Distributed locks"
+        ]
+      }
+    ],
+    "skillsContext": [
+      "Software Engineering",
+      "Problem Solving",
+      "Web Architecture"
+    ],
+    "_id": "d85ea92c-de19-4d4c-b320-5142b4e9b971",
+    "overallScore": 35,
+    "reportId": "8cb8d996-fc6e-43f9-8309-95c78ba92120"
+  },
+  {
+    "id": "d1a37917-3550-4e31-b0a9-61ae2dfdc9d1",
+    "userId": "google-mock-id",
+    "company": "TCS",
+    "role": "Software Engineer",
+    "difficulty": "Easy",
+    "status": "ongoing",
+    "createdAt": "2026-07-04T19:27:13.276494",
+    "updatedAt": "2026-07-04T19:27:13.546866",
+    "messages": [
+      {
+        "id": "ai-dd0dbddf",
+        "role": "interviewer",
+        "content": "How does Garbage Collection work in your primary programming language, and what are the main causes of memory leaks in production?",
+        "timestamp": "2026-07-04T19:27:13.506357"
+      },
+      {
+        "id": "ai-7cc63ac1",
+        "role": "interviewer",
+        "content": "Tell me about a time when you disagreed with a technical decision made by your lead. How did you handle the discussion and what was the outcome?",
+        "timestamp": "2026-07-04T19:27:13.546827"
+      }
+    ],
+    "currentQuestionIndex": 0,
+    "totalQuestions": 5,
+    "activeQuestions": [
+      {
+        "id": "9093bf7c-a28e-43a2-a8f4-7e1276925b47",
+        "text": "How does Garbage Collection work in your primary programming language, and what are the main causes of memory leaks in production?",
+        "category": "Technical",
+        "difficulty": "Medium",
+        "suggestedPoints": [
+          "Reference counting",
+          "Mark-and-sweep",
+          "Unclosed resources",
+          "Static references"
+        ]
+      },
+      {
+        "id": "0fcf5c31-0761-40f9-b953-3b1f54b33da4",
+        "text": "Tell me about a time when you disagreed with a technical decision made by your lead. How did you handle the discussion and what was the outcome?",
+        "category": "Behavioral",
+        "difficulty": "Medium",
+        "suggestedPoints": [
+          "STAR format",
+          "Disagreement resolution",
+          "Data-driven negotiation"
+        ]
+      }
+    ],
+    "skillsContext": [
+      "Python",
+      "Javascript",
+      "React",
+      "Node",
+      "Fastapi",
+      "SQL",
+      "Docker",
+      "Git",
+      "Java",
+      "Html",
+      "Css"
+    ],
+    "_id": "d1a37917-3550-4e31-b0a9-61ae2dfdc9d1"
+  }
+]

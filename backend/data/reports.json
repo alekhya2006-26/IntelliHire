@@ -1,0 +1,197 @@
+[
+  {
+    "id": "8cb8d996-fc6e-43f9-8309-95c78ba92120",
+    "interviewId": "d85ea92c-de19-4d4c-b320-5142b4e9b971",
+    "userId": "google-mock-id",
+    "overallScore": 39,
+    "technicalScore": 40,
+    "communicationScore": 45,
+    "confidenceScore": 46,
+    "problemSolvingScore": 39,
+    "radarScores": [
+      {
+        "subject": "Technical Code",
+        "score": 40,
+        "fullMark": 100
+      },
+      {
+        "subject": "Communication Pace",
+        "score": 45,
+        "fullMark": 100
+      },
+      {
+        "subject": "Confidence Delivery",
+        "score": 46,
+        "fullMark": 100
+      },
+      {
+        "subject": "Problem Analysis",
+        "score": 39,
+        "fullMark": 100
+      },
+      {
+        "subject": "Coverage & Structure",
+        "score": 34,
+        "fullMark": 100
+      }
+    ],
+    "companyReadiness": [
+      {
+        "company": "Google",
+        "score": 34,
+        "status": "Critical"
+      },
+      {
+        "company": "Microsoft",
+        "score": 35,
+        "status": "Critical"
+      },
+      {
+        "company": "Amazon",
+        "score": 37,
+        "status": "Critical"
+      },
+      {
+        "company": "Accenture",
+        "score": 50,
+        "status": "Critical"
+      },
+      {
+        "company": "Wipro",
+        "score": 60,
+        "status": "Improving"
+      }
+    ],
+    "skillGapAnalysis": [
+      {
+        "skill": "Algorithmic Optimizations & Complexity",
+        "gapLevel": "High",
+        "description": "Fails to structure clean spatial configurations. Struggles to explain Big O runtime constraints under scale.",
+        "resources": [
+          {
+            "type": "video",
+            "title": "NeetCode - Data Structures and Algorithms",
+            "url": "https://www.youtube.com/@NeetCode"
+          },
+          {
+            "type": "book",
+            "title": "Introduction to Algorithms (CLRS)",
+            "url": "https://mitpress.mit.edu/9780262046304/introduction-to-algorithms/"
+          }
+        ]
+      },
+      {
+        "skill": "System Architecture Design",
+        "gapLevel": "High",
+        "description": "Struggles with replication topologies, partitioning strategies, and database horizontal scaling bounds.",
+        "resources": [
+          {
+            "type": "video",
+            "title": "System Design Fight Club - Distributed Systems Architecture",
+            "url": "https://www.youtube.com/results?search_query=system+design+fight+club"
+          },
+          {
+            "type": "book",
+            "title": "System Design Interview by Alex Xu",
+            "url": "https://bytebytego.com/"
+          }
+        ]
+      },
+      {
+        "skill": "STAR Method Behavioral Pitching",
+        "gapLevel": "Medium",
+        "description": "Exhibits issues structuring project narratives. Fails to describe results in quantifiable business metrics.",
+        "resources": [
+          {
+            "type": "article",
+            "title": "The STAR Method Guide - Indeed Career Center",
+            "url": "https://www.indeed.com/career-advice/interviewing/star-method"
+          }
+        ]
+      }
+    ],
+    "weeklyRoadmap": [
+      {
+        "day": "Monday",
+        "topic": "Algorithmic Complexity & DSA Review",
+        "focusArea": "Focus on Graphs, DFS, BFS traversal optimization, and space-complexity tradeoffs.",
+        "completed": false,
+        "resources": [
+          {
+            "type": "video",
+            "title": "NeetCode Graphs",
+            "url": "https://www.youtube.com/watch?v=EgI5nU9BtA4"
+          }
+        ]
+      },
+      {
+        "day": "Tuesday",
+        "topic": "Distributed Storage & DB Indexing",
+        "focusArea": "Review B-Trees vs LSM-Trees, database indexing, shard keys, and caching policies.",
+        "completed": false,
+        "resources": [
+          {
+            "type": "book",
+            "title": "DDIA Chapter 3 - Storage Engine Basics",
+            "url": "https://www.google.com/search?q=DDIA+Chapter+3"
+          }
+        ]
+      },
+      {
+        "day": "Wednesday",
+        "topic": "Microservice Communication Protocols",
+        "focusArea": "Study RPC protocols (gRPC, REST), serialization buffers (ProtoBuf, JSON), and message queues (Kafka).",
+        "completed": false,
+        "resources": [
+          {
+            "type": "video",
+            "title": "ByteByteGo - gRPC vs REST",
+            "url": "https://www.youtube.com/watch?v=GNvT61vC9M0"
+          }
+        ]
+      },
+      {
+        "day": "Thursday",
+        "topic": "System Design Outlining",
+        "focusArea": "Practice designing a distributed rate limiter, URL shortener, or news feed. Draw diagrams.",
+        "completed": false,
+        "resources": [
+          {
+            "type": "book",
+            "title": "System Design Interview (Xu) Vol 1",
+            "url": "https://bytebytego.com/"
+          }
+        ]
+      },
+      {
+        "day": "Friday",
+        "topic": "STAR Method Behavioral Optimization",
+        "focusArea": "Prepare 3 stories (conflict, mistake, achievement) matching the company's Leadership Principles.",
+        "completed": false,
+        "resources": [
+          {
+            "type": "article",
+            "title": "Amazon Leadership Principles Guide",
+            "url": "https://www.amazon.jobs/content/en/our-value-proposition/leadership-principles"
+          }
+        ]
+      },
+      {
+        "day": "Saturday",
+        "topic": "Full Mock Simulation",
+        "focusArea": "Attempt another session in Adaptive Hard mode under strict timing constraint limits.",
+        "completed": false,
+        "resources": []
+      },
+      {
+        "day": "Sunday",
+        "topic": "Roadmap Progression Review",
+        "focusArea": "Review notes, verify indices, and verify badge progression in the Settings page.",
+        "completed": false,
+        "resources": []
+      }
+    ],
+    "createdAt": "2026-07-04T19:19:42.646649",
+    "_id": "8cb8d996-fc6e-43f9-8309-95c78ba92120"
+  }
+]
